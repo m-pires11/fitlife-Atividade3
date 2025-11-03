@@ -20,17 +20,17 @@ O formulário de cadastro possui **validação de campos** e salva os dados no *
 ## Estrutura do Projeto
 ```
 fitlife/
-├── index.html           # Página inicial
-├── cadastro.html        # Página de cadastro
-├── projetos.html        # Página de treinos/projetos
-├── README.md            # Arquivo de descrição do projeto
+├── index.html           
+├── cadastro.html       
+├── projetos.html       
+├── README.md            
 └── assets/
     ├── css/
-    │   └── style.css   # Arquivo de estilos CSS
+    │   └── style.css   
     ├── js/
-    │   ├── script.js       # JavaScript principal (menu, SPA, formulário)
-    │   ├── templates.js    # JavaScript de templates (SPA)
-    │   └── validacao.js    # JavaScript de validação de formulário
+    │   ├── script.js       
+    │   ├── templates.js    
+    │   └── validacao.js    
     └── img/
         ├── forca.jpg
         ├── flexibilidade.jpg
