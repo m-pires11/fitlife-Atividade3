@@ -1,5 +1,5 @@
 # FitLife - SPA Interativo
-[Link do projeto no GitHub Pages](https://m-pires11.github.io/fitlife-Atividade3/)
+[Link do projeto Fitlife (SPA)](https://m-pires11.github.io/fitlife-Atividade3/)
 
 ## Descrição
 O **FitLife** é um site de treinos que funciona como **SPA (Single Page Application)**, permitindo navegar entre Início, Treinos e Cadastro **sem recarregar a página**.  
