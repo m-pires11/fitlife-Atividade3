@@ -1,42 +1,34 @@
 # FitLife - SPA Interativo
-[Link do projeto Fitlife (SPA)](https://m-pires11.github.io/fitlife-Atividade3/)
+[Veja o projeto online](https://m-pires11.github.io/fitlife-Atividade4/)
 
 ## Descrição
-O **FitLife** é um site de treinos que funciona como **SPA (Single Page Application)**, permitindo navegar entre Início, Treinos e Cadastro **sem recarregar a página**.  
-
-O formulário de cadastro possui **validação de campos** e salva os dados no **LocalStorage** do navegador.
+O **FitLife** é um site de treinos com páginas de **Início, Treinos e Cadastro**, totalmente funcional e responsivo.  
+O formulário de cadastro possui **mensagem de sucesso ao enviar** e pode ser testado diretamente pelo navegador.
 
 ---
 
 ## Funcionalidades
-- Navegação dinâmica entre páginas (SPA)  
+- Navegação entre páginas Início, Treinos e Cadastro  
 - Menu hambúrguer responsivo em telas pequenas  
-- Validação de formulário com mensagem de sucesso/erro  
-- Armazenamento local dos dados do usuário (LocalStorage)  
-- Layout responsivo e moderno
+- Formulário de cadastro funcional com mensagem de sucesso  
+- Layout moderno e responsivo  
+- Estrutura semântica e acessível  
 
 ---
 
-## Estrutura do Projeto
-```
-fitlife/
-├── index.html           
-├── cadastro.html       
-├── projetos.html       
-├── README.md            
-└── assets/
-    ├── css/
-    │   └── style.css   
-    ├── js/
-    │   ├── script.js       
-    │   ├── templates.js    
-    │   └── validacao.js    
-    └── img/
-        ├── forca.jpg
-        ├── flexibilidade.jpg
-        ├── yoga.jpg
-        ├── pilates.jpg
-        ├── cardio.jpg
-        └── circuito.jpg
-```
+## Como Testar
+1. Abra o projeto pelo link acima ou localmente abrindo `index.html` no navegador.  
+2. Navegue entre as páginas usando o menu.  
+3. Clique em “Começar Agora” para acessar o formulário de cadastro.  
+4. Preencha os campos e veja a mensagem de sucesso.  
 
+---
+
+## Autor
+- **Matheus Pires**  
+- GitHub: [https://github.com/m-pires11](https://github.com/m-pires11)
+
+---
+
+## Status do Projeto
+✅ Concluído e funcional
