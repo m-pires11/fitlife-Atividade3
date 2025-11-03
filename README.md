@@ -18,6 +18,7 @@ O formulário de cadastro possui **validação de campos** e salva os dados no *
 ---
 
 ## Estrutura do Projeto
+```
 fitlife/
 ├── index.html           # Página inicial
 ├── cadastro.html        # Página de cadastro
@@ -37,4 +38,5 @@ fitlife/
         ├── pilates.jpg
         ├── cardio.jpg
         └── circuito.jpg
+```
 
